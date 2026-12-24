@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Diva Caesary" width="100%"/>
+<img src="banner.svg" alt="Diva Caesary" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=D95A86&center=true&vCenter=true&width=560&lines=Tulis+kalimat+pertama+di+sini;Tulis+kalimat+kedua+di+sini;Tulis+kalimat+ketiga+di+sini" alt="intro"/></a>
 
@@ -15,9 +15,9 @@
 
 <br/>
 
-<img src="assets/title-about.svg" alt="About me" width="100%"/>
+<img src="title-about.svg" alt="About me" width="100%"/>
 
-<img align="right" src="assets/about.svg" width="230" alt=""/>
+<img align="right" src="about.svg" width="230" alt=""/>
 
 Tulis perkenalan singkat di sini: jurusan, **kampus kamu**, dan kota asal.
 Lanjutkan dengan **bidang yang kamu tekuni** dan kegiatan kamu sekarang.
@@ -26,31 +26,31 @@ Paragraf kedua untuk pengalaman, organisasi, atau hal yang sedang kamu pelajari.
 
 <br clear="right"/>
 
-<img src="assets/title-tech.svg" alt="Tech stack" width="100%"/>
+<img src="title-tech.svg" alt="Tech stack" width="100%"/>
 
 <div align="center">
 
-<!-- Ganti nama file sesuai keahlianmu. Pilihan ikon ada di folder assets/icons -->
-<img src="assets/icons/python.svg" width="66" alt="Python"/>
-<img src="assets/icons/javascript.svg" width="66" alt="JavaScript"/>
-<img src="assets/icons/html5.svg" width="66" alt="HTML"/>
-<img src="assets/icons/css.svg" width="66" alt="CSS"/>
-<img src="assets/icons/mysql.svg" width="66" alt="MySQL"/>
-<img src="assets/icons/figma.svg" width="66" alt="Figma"/>
-<img src="assets/icons/git.svg" width="66" alt="Git"/>
+<!-- Ganti nama file sesuai keahlianmu. Pilihan ikon ada di halaman depan repo -->
+<img src="python.svg" width="66" alt="Python"/>
+<img src="javascript.svg" width="66" alt="JavaScript"/>
+<img src="html5.svg" width="66" alt="HTML"/>
+<img src="css.svg" width="66" alt="CSS"/>
+<img src="mysql.svg" width="66" alt="MySQL"/>
+<img src="figma.svg" width="66" alt="Figma"/>
+<img src="git.svg" width="66" alt="Git"/>
 
 </div>
 
 <br/>
 
-<img src="assets/title-highlights.svg" alt="Highlights" width="100%"/>
+<img src="title-highlights.svg" alt="Highlights" width="100%"/>
 
 > **[nama-karya-unggulan](https://github.com/USERNAME)**
 > Ceritakan satu karya, riset, atau lomba yang paling kamu banggakan. *Status atau pencapaiannya.*
 
 <br/>
 
-<img src="assets/title-projects.svg" alt="Projects" width="100%"/>
+<img src="title-projects.svg" alt="Projects" width="100%"/>
 
 | | Project | What it is |
 |:-:|:--|:--|
@@ -60,7 +60,7 @@ Paragraf kedua untuk pengalaman, organisasi, atau hal yang sedang kamu pelajari.
 
 <br/>
 
-<img src="assets/title-stats.svg" alt="Stats" width="100%"/>
+<img src="title-stats.svg" alt="Stats" width="100%"/>
 
 <div align="center">
 
@@ -75,6 +75,6 @@ Paragraf kedua untuk pengalaman, organisasi, atau hal yang sedang kamu pelajari.
 
 *Bloom at your own pace.* 🪷
 
-<img src="assets/footer.svg" width="100%" alt=""/>
+<img src="footer.svg" width="100%" alt=""/>
 
 </div>
